@@ -11,7 +11,7 @@ A LinkedIn-inspired social networking web application built using HTML, CSS, Jav
 
 \- Like and comment on posts
 
-\- User profiles
+\- User profiles 
 
 \- MySQL database integration
 
